@@ -29,15 +29,11 @@ I'm especially interested in AI tools, educational technology, and solutions tha
 
 ## Featured Projects
 
-### Smart Peer / Peer
-An AI-based virtual teammate designed to support students during group projects.  
-The agent helps students improve soft skills such as teamwork, communication, creativity, English usage, task division, and self-learning.
-
-The goal is to make learning more supportive, interactive, and close to the students' world.
-
-### Hack the Gap Hackathon Project
+### Hack the Gap Hackathon Project - Smart Peer / Peer
 A hackathon project focused on solving challenges young people face in their career development journey.
-
+ AI-based virtual teammate designed to support students during group projects.  
+The agent helps students improve soft skills such as teamwork, communication, creativity, English usage, task division, and self-learning.
+The goal is to make learning more supportive, interactive, and close to the students' world.
 During this experience, I learned the importance of:
 - Clear communication
 - Defined team roles
@@ -45,8 +41,19 @@ During this experience, I learned the importance of:
 - Asking for help early
 - Staying flexible under pressure
 - Building meaningful solutions, not just flashy features
+### Data Structures Projects
+C++ implementations of core data structures and algorithms.
 
-## What I'm Currently Learning
+**Topics:** AVL Trees, Hash Tables, Linked Lists, Union-Find, Iterators  
+**What I learned:** Memory management, debugging, object-oriented design, complexity analysis.
+
+
+### C Programming Projects
+A collection of C programming exercises and projects focused on recursion, pointers, strings, arrays, dynamic memory allocation, and backtracking.
+
+**Focus:** Low-level programming and problem solving  
+**What I learned:** Procedural design, memory handling, recursion, and debugging.
+## What I'm Currently Learning 
 
 - Advanced C/C++ programming
 - AI concepts and AI agents
