@@ -9,8 +9,6 @@ I'm especially interested in AI tools, educational technology, and solutions tha
 
 - 🎓 Computer Science student
 - 💻 Interested in C, C++, Python, and AI
-- 🤖 Currently exploring AI agents and educational technology
-- 🚀 Participated in Hack the Gap Hackathon by Moshal Program Israel and monday.com
 - 🌱 Always learning, improving, and building new projects
 - 🤝 I enjoy teamwork, communication, and solving problems under pressure
 
